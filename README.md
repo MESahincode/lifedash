@@ -1,2 +1,2 @@
 # lifedash
-lifedash adlı dashboard sitemin dosyalarına ulaşabilirsiniz. 
+## Access the source files for my lifedash dashboard website here.##
